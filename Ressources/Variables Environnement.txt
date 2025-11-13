@@ -1,0 +1,3 @@
+JNOTES_TOKEN_DB=LiteDb_Test_Password_2025	// Mot de passe BD LiteDB
+
+setx JNOTES_TOKEN_DB LiteDb_Test_Password_2025 /m
